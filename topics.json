@@ -1,0 +1,664 @@
+{
+  "topics": [
+    {
+      "id": "sva",
+      "title": "Subject–Verb Agreement",
+      "priority": "high",
+      "category": "core",
+      "stage": 2,
+      "summary": "The most-tested TOEFL ITP topic. Verb agrees with subject, not nearest noun.",
+      "explanation": "Every sentence requires agreement between subject and verb. Singular subject → singular verb. Plural subject → plural verb.\n\nKey rule: The verb agrees with the SUBJECT, not with the noun closest to it.",
+      "examples": [
+        { "wrong": "The box of chocolates are on the table.", "right": "The box of chocolates is on the table.", "note": "Subject is 'box' (singular), not 'chocolates'" },
+        { "wrong": "Everyone in the class are late.", "right": "Everyone in the class is late.", "note": "Indefinite pronouns like 'everyone' are always singular" },
+        { "wrong": "Either the manager or the employees is responsible.", "right": "Either the manager or the employees are responsible.", "note": "With 'either...or,' verb agrees with the CLOSER subject" },
+        { "wrong": "The team are winning the game.", "right": "The team is winning the game.", "note": "Collective nouns (team, family, committee) are singular in American English" }
+      ],
+      "traps": [
+        { "name": "Words between S and V", "detail": "Prepositional phrases (of, with, along with) do NOT affect the verb.", "example": "The manager WITH two assistants is here." },
+        { "name": "Indefinite pronouns", "detail": "Always singular: everyone, each, either, neither, one, someone, anybody, no one.", "example": "Each of the students has a book." },
+        { "name": "Collective nouns", "detail": "team, family, group, committee = singular in American English.", "example": "The committee has decided." }
+      ],
+      "questions": [
+        { "type": "structure", "prompt": "The number of applicants _______ significantly this year.", "options": ["has increased", "have increased", "are increasing", "is increasing"], "answer": 0, "explanation": "\"The number\" is singular, so \"has increased\" is correct." },
+        { "type": "written-expression", "prompt": "Each of the students in the advanced class are preparing for the exam.", "words": ["Each", "are preparing"], "underlined": [0, 3], "answer": 3, "explanation": "\"Each\" is singular, so it should be \"is preparing,\" not \"are preparing.\"" },
+        { "type": "structure", "prompt": "Neither the teachers nor the principal _______ to the decision.", "options": ["agrees", "agree", "is agreeing", "have agreed"], "answer": 0, "explanation": "With \"neither...nor,\" verb agrees with closer subject (principal = singular): \"agrees.\"" },
+        { "type": "written-expression", "prompt": "The research team have made significant discoveries in marine biology.", "words": ["team", "have"], "underlined": [0, 1], "answer": 1, "explanation": "\"Team\" is singular (American English), so \"has made,\" not \"have made.\"" },
+        { "type": "structure", "prompt": "One of my friends _______ a doctor.", "options": ["is", "are", "have been", "being"], "answer": 0, "explanation": "\"One\" is singular, so \"is.\"" }
+      ]
+    },
+    {
+      "id": "parallel-structure",
+      "title": "Parallel Structure",
+      "priority": "high",
+      "category": "core",
+      "stage": 2,
+      "summary": "Items in lists and comparisons must have matching grammatical form.",
+      "explanation": "When you list items or compare them using conjunctions (and, or, but, both…and, either…or, neither…nor, not only…but also), every item must have matching grammatical form.\n\nThis applies to: nouns, verbs, adjectives, phrases.",
+      "examples": [
+        { "wrong": "She likes reading, swimming, and to dance.", "right": "She likes reading, swimming, and dancing.", "note": "All gerunds (same form)" },
+        { "wrong": "He came, saw, and was conquering.", "right": "He came, saw, and conquered.", "note": "All simple past verbs" },
+        { "wrong": "The room is clean, spacious, and has good lighting.", "right": "The room is clean, spacious, and bright.", "note": "All adjectives" },
+        { "wrong": "She is not only smart but also she is hardworking.", "right": "She is not only smart but also hardworking.", "note": "Parallel adjectives after 'not only...but also'" }
+      ],
+      "traps": [
+        { "name": "Correlative pairs", "detail": "both X and Y, either X or Y, neither X nor Y, not only X but also Y must have matching forms.", "example": "Both intelligent and creative (both adjectives)." },
+        { "name": "Lists with 'and'", "detail": "All items in a list must match in form.", "example": "He likes to swim, run, and jump." }
+      ],
+      "questions": [
+        { "type": "structure", "prompt": "She is not only talented but also very _______.", "options": ["hard work", "hardworking", "works hard", "to work hard"], "answer": 1, "explanation": "After 'not only...but also,' we need parallel adjectives. 'Hardworking' matches 'talented.'" },
+        { "type": "written-expression", "prompt": "The students enjoyed reading novels, discussing themes, and to analyze characters.", "words": ["reading", "discussing", "to analyze"], "underlined": [1, 2, 3], "answer": 3, "explanation": "Gerunds 'reading' and 'discussing,' so 'to analyze' should be 'analyzing.'" },
+        { "type": "structure", "prompt": "She succeeds through hard work and _______.", "options": ["because she is determined", "by determination", "from her determination", "she is determined"], "answer": 1, "explanation": "Parallel prepositions: 'through hard work and by determination.'" },
+        { "type": "written-expression", "prompt": "The project requires planning, organizing, and to execute efficiently.", "words": ["planning", "organizing", "to execute"], "underlined": [2, 3], "answer": 2, "explanation": "All gerunds needed: 'executing' not 'to execute.'" },
+        { "type": "structure", "prompt": "He is both intelligent and _______.", "options": ["a creative person", "creative", "he is creative", "creates"], "answer": 1, "explanation": "Parallel adjectives: 'both intelligent and creative.'" }
+      ]
+    },
+    {
+      "id": "word-form",
+      "title": "Word Form (Word Choice)",
+      "priority": "high",
+      "category": "core",
+      "stage": 2,
+      "summary": "Using the correct part of speech in the right position.",
+      "explanation": "TOEFL tests whether you use the right part of speech in the right slot. Detection: find the word, identify what's around it, decide what part of speech that slot needs.\n\nCommon patterns: adjective before noun / adverb after verb; noun after article.",
+      "examples": [
+        { "wrong": "She speaks English fluent.", "right": "She speaks English fluently.", "note": "After a verb, use an adverb, not an adjective" },
+        { "wrong": "The decide was difficult.", "right": "The decision was difficult.", "note": "After article 'the,' use a noun, not a verb" },
+        { "wrong": "He has successful parents.", "right": "He has successful parents.", "note": "Correct — adjective before noun" },
+        { "wrong": "I am very interested in art.", "right": "I am very interested in art.", "note": "Correct — past participle adjective" }
+      ],
+      "traps": [
+        { "name": "Adjective vs. Adverb", "detail": "Before noun = adjective. After verb = adverb.", "example": "quick runner (adj), runs quickly (adv)" },
+        { "name": "Word families", "detail": "analyze→analytical, decide→decision, create→creative", "example": "This approach is very analytical (adj), not analysis (noun)." }
+      ],
+      "questions": [
+        { "type": "structure", "prompt": "The teacher's _______ was very clear.", "options": ["explain", "explanation", "explained", "explaining"], "answer": 1, "explanation": "Noun needed: 'explanation.'" },
+        { "type": "written-expression", "prompt": "The company's success is due to creative marketing and efficient operations.", "words": ["success", "creative", "efficient"], "underlined": [0, 1, 2], "answer": -1, "explanation": "Correct! Success (noun), creative (adj), efficient (adj)." },
+        { "type": "structure", "prompt": "The students responded _______ to the challenging questions.", "options": ["intelligence", "intelligent", "intelligently", "intellect"], "answer": 2, "explanation": "Adverb needed after verb: 'intelligently.'" },
+        { "type": "written-expression", "prompt": "The professor's analytical approach to the problem was very efficiency.", "words": ["analytical", "efficiency"], "underlined": [0, 2], "answer": 2, "explanation": "Should be 'efficient' (adjective after 'was'), not 'efficiency' (noun)." },
+        { "type": "structure", "prompt": "She made a _______ decision about her career.", "options": ["wisely", "wise", "wisdom", "wises"], "answer": 1, "explanation": "Adjective before noun: 'wise decision.'" }
+      ]
+    },
+    {
+      "id": "articles",
+      "title": "Articles (a / an / the / Ø)",
+      "priority": "high",
+      "category": "core",
+      "stage": 2,
+      "summary": "Correct use of indefinite (a/an), definite (the), and zero articles.",
+      "explanation": "a/an: first mention, singular countable, general\nthe: specific, known, unique, superlatives, ordinals, second mention\nØ (no article): plural general, uncountable general, most proper nouns, languages, sports, meals\n\nUse 'the' with: unique things (sun, moon, president), superlatives (best, most), oceans/rivers.",
+      "examples": [
+        { "wrong": "She is the student at Harvard.", "right": "She is a student at Harvard.", "note": "One of many = a, not the" },
+        { "wrong": "Sun rises in the east.", "right": "The sun rises in the east.", "note": "Unique thing = the" },
+        { "wrong": "The life is short.", "right": "Life is short.", "note": "Abstract/general concept = no article" },
+        { "wrong": "He plays the football.", "right": "He plays football.", "note": "Sports = no article" }
+      ],
+      "traps": [
+        { "name": "a vs. an", "detail": "Based on SOUND, not spelling. 'a university' (yoo-), 'an hour' (silent h)", "example": "" },
+        { "name": "First vs. second mention", "detail": "First = a/an; second = the", "example": "I saw a dog. The dog was white." }
+      ],
+      "questions": [
+        { "type": "structure", "prompt": "I saw _______ interesting movie last night. _______ movie was about time travel.", "options": ["an...The", "a...The", "a...An", "the...A"], "answer": 0, "explanation": "First mention with vowel sound = 'an'; second mention = 'The.'" },
+        { "type": "written-expression", "prompt": "The information I received yesterday was incomplete and confusing.", "words": ["The", "information"], "underlined": [0, 1], "answer": -1, "explanation": "Correct! 'Information' is uncountable, and 'the' is appropriate for specific info." },
+        { "type": "structure", "prompt": "She is _______ best student in _______ class.", "options": ["the...the", "the...a", "a...the", "a...a"], "answer": 0, "explanation": "Superlative needs 'the': 'the best.' Second 'the' for specific class." },
+        { "type": "written-expression", "prompt": "I study English language every day at the school.", "words": ["English", "school"], "underlined": [0, 4], "answer": 1, "explanation": "Languages and 'school' (when at a location) don't need articles: 'study English' and 'at school.'" },
+        { "type": "structure", "prompt": "She is _______ doctor and _______ best one in town.", "options": ["a...the", "the...a", "a...a", "the...the"], "answer": 0, "explanation": "First mention = 'a doctor'; superlative = 'the best.'" }
+      ]
+    },
+    {
+      "id": "comparisons",
+      "title": "Comparisons (Comparative & Superlative)",
+      "priority": "high",
+      "category": "core",
+      "stage": 2,
+      "summary": "Correct forms and structures for comparing two or more things.",
+      "explanation": "Comparative: -er (one syllable) or more + adj (2+ syllables). For two things only.\nSuperlative: -est or the most + adj. For three or more things.\n\nStructure: comparative + than; superlative + the + (in/of); equal comparison = as...as.",
+      "examples": [
+        { "wrong": "She is more taller than me.", "right": "She is taller than me.", "note": "No double comparatives" },
+        { "wrong": "He is the most fastest runner.", "right": "He is the fastest runner.", "note": "No double superlatives" },
+        { "wrong": "Of the two students, she is the smartest.", "right": "Of the two students, she is the smarter.", "note": "Two things = comparative; 3+ = superlative" },
+        { "wrong": "She is so smart as her sister.", "right": "She is as smart as her sister.", "note": "Use 'as...as' for equal comparison" }
+      ],
+      "traps": [
+        { "name": "Double comparatives/superlatives", "detail": "Never say 'more better' or 'the most fastest'", "example": "" },
+        { "name": "Two vs. three+", "detail": "Two items = comparative (-er). Three+ items = superlative (-est/most)", "example": "" }
+      ],
+      "questions": [
+        { "type": "structure", "prompt": "Of the three candidates, John is _______ qualified.", "options": ["more qualified", "the most qualified", "very qualified", "most qualified"], "answer": 1, "explanation": "Three or more = superlative. 'The most qualified.'" },
+        { "type": "written-expression", "prompt": "This book is more interesting than the other book.", "words": ["more interesting", "than"], "underlined": [1, 2], "answer": -1, "explanation": "Correct! Comparing two books with comparative form and 'than.'" },
+        { "type": "structure", "prompt": "Tokyo is _______ city in Japan.", "options": ["the larger", "the largest", "larger", "largest"], "answer": 1, "explanation": "Superlative: 'the largest city.'" },
+        { "type": "written-expression", "prompt": "She is so beautiful than anyone I know.", "words": ["so beautiful"], "underlined": [0, 1], "answer": 0, "explanation": "Should be 'as beautiful as,' not 'so beautiful than.'" },
+        { "type": "structure", "prompt": "This solution is _______ efficient as the previous one.", "options": ["more", "as", "much", "very"], "answer": 1, "explanation": "Equal comparison: 'as efficient as.'" }
+      ]
+    },
+    {
+      "id": "reduced-clauses",
+      "title": "Reduced Clauses",
+      "priority": "high",
+      "category": "clauses",
+      "stage": 3,
+      "summary": "Shortened clauses using -ing and -ed participles instead of full relative/adverb clauses.",
+      "explanation": "TOEFL loves reduced clauses. A relative clause with 'who/which/that + be' can drop those words.\n\nRule: -ing for active, -ed/past participle for passive.\n\nAlso watch for dangling modifiers—the reduced clause must refer to the subject of the main clause.",
+      "examples": [
+        { "wrong": "Walking down the street, a car hit me.", "right": "Walking down the street, I was hit by a car.", "note": "The car wasn't walking! Dangling modifier." },
+        { "wrong": "The man who is standing there is my uncle.", "right": "The man standing there is my uncle.", "note": "Drop 'who is' before the -ing form" },
+        { "wrong": "The book that was written by Tolstoy is famous.", "right": "The book written by Tolstoy is famous.", "note": "Drop 'that was' before the past participle" }
+      ],
+      "traps": [
+        { "name": "Dangling modifiers", "detail": "The reduced clause must refer to main clause subject.", "example": "Sitting in the park, the birds sang beautifully." }
+      ],
+      "questions": [
+        { "type": "written-expression", "prompt": "Having finished their homework, the students were allowed to leave early.", "words": ["Having finished", "the students"], "underlined": [0, 2], "answer": -1, "explanation": "Correct! Reduced clause refers to 'the students.'" },
+        { "type": "structure", "prompt": "The student _______ in the library is my classmate.", "options": ["who studies", "studied", "studying", "who is studying"], "answer": 2, "explanation": "Reduced active adjective clause: 'studying.'" },
+        { "type": "written-expression", "prompt": "Driving through the city, we saw many interesting neighborhoods.", "words": ["Driving", "we"], "underlined": [0, 2], "answer": -1, "explanation": "Correct! The reduced clause refers to 'we.'" },
+        { "type": "structure", "prompt": "The project _______ by the team last month was very successful.", "options": ["completed", "completing", "who completed", "that completing"], "answer": 0, "explanation": "Reduced passive clause: 'completed' (past participle)." },
+        { "type": "written-expression", "prompt": "Found in the attic, the old letters revealed family secrets.", "words": ["Found", "the old letters"], "underlined": [0, 2], "answer": -1, "explanation": "Correct! Reduced clause refers to 'the old letters.'" }
+      ]
+    },
+    {
+      "id": "sentence-components",
+      "title": "Sentence Components",
+      "priority": "foundation",
+      "category": "foundation",
+      "stage": 1,
+      "summary": "Every sentence needs at least a subject and a verb. Understand S-V-O-C patterns.",
+      "explanation": "5 basic patterns:\n1. S + V: Birds fly\n2. S + V + O: She reads books\n3. S + V + IO + DO: He gave me flowers\n4. S + V + C: She is a teacher\n5. S + V + O + C: They elected him president\n\nSubject = doer; Verb = action/state; Object = receiver; Complement = renames subject.",
+      "examples": [
+        { "wrong": "The students are study.", "right": "The students are studying.", "note": "Be + V-ing (not just V)" },
+        { "wrong": "He gave me.", "right": "He gave me a gift.", "note": "Transitive verbs need an object" }
+      ],
+      "traps": [
+        { "name": "Linking verbs", "detail": "Be, seem, become, appear = need complement, not object", "example": "She is happy (complement)" }
+      ],
+      "questions": [
+        { "type": "structure", "prompt": "The manager _______ the new proposal to the team yesterday.", "options": ["presented", "is presenting", "presenting", "will present"], "answer": 0, "explanation": "Simple past for completed action: 'presented.'" },
+        { "type": "written-expression", "prompt": "The committee decided that the budget increases was necessary.", "words": ["budget increases", "was"], "underlined": [1, 2], "answer": 2, "explanation": "'Budget increases' is plural, so should be 'were,' not 'was.'" },
+        { "type": "structure", "prompt": "She _______ very happy about the results.", "options": ["is seeming", "seems", "seem", "is seemed"], "answer": 1, "explanation": "Linking verb: 'seems happy.'" },
+        { "type": "written-expression", "prompt": "The teacher gave the students their assignments and explained everything clearly.", "words": ["gave", "explained"], "underlined": [1, 4], "answer": -1, "explanation": "Correct! Both verbs properly conjugated." },
+        { "type": "structure", "prompt": "The committee _______ the new member president of the organization.", "options": ["elected", "elects", "is electing", "have elected"], "answer": 0, "explanation": "S + V + O + C: 'elected him president.'" }
+      ]
+    },
+    {
+      "id": "phrases-vs-clauses",
+      "title": "Phrases vs. Clauses",
+      "priority": "foundation",
+      "category": "foundation",
+      "stage": 1,
+      "summary": "Phrase has no finite verb; clause has both subject and finite verb.",
+      "explanation": "Phrase examples:\n• Noun: the tall building\n• Verb: has been studying\n• Prepositional: under the table\n• Gerund: swimming in the lake\n• Infinitive: to learn English\n\nClause: She studies hard (has both S and V).",
+      "examples": [
+        { "wrong": "He is the student in the class most intelligent.", "right": "He is the most intelligent student in the class.", "note": "Word order matters" }
+      ],
+      "traps": [
+        { "name": "Dependent vs. independent", "detail": "Dependent = incomplete; independent = complete", "example": "" }
+      ],
+      "questions": [
+        { "type": "structure", "prompt": "The students _______ in the library all afternoon.", "options": ["studying", "studied", "are studying", "to study"], "answer": 2, "explanation": "Present continuous: 'are studying.'" },
+        { "type": "written-expression", "prompt": "Reading books and playing sports are her favorite activities.", "words": ["Reading", "playing", "are"], "underlined": [0, 1, 2], "answer": -1, "explanation": "Correct! Gerund phrases as compound subject with plural verb 'are.'" },
+        { "type": "structure", "prompt": "The teacher explained the lesson _______ the students understood.", "options": ["so that", "because", "for", "while"], "answer": 0, "explanation": "'So that' shows purpose: explained so that they understood." },
+        { "type": "written-expression", "prompt": "Writing letters and sending emails are both forms of communication.", "words": ["Writing", "sending", "are"], "underlined": [0, 1, 2], "answer": -1, "explanation": "Correct! Two gerund phrases joined by 'and' take plural verb." },
+        { "type": "structure", "prompt": "After _______ the project, they celebrated their success.", "options": ["completing", "complete", "to complete", "completed"], "answer": 0, "explanation": "After preposition = gerund: 'after completing.'" }
+      ]
+    },
+    {
+      "id": "word-order",
+      "title": "Word Order",
+      "priority": "high",
+      "category": "core",
+      "stage": 3,
+      "summary": "English word order is strict. Common TOEFL errors involve adjectives, adverbs, and questions.",
+      "explanation": "Standard order: Subject + Verb + Object + Manner + Place + Time.\n\nEmbedded questions use STATEMENT order, not question order.\n\nFrequency adverbs: before main verb or after 'be'.",
+      "examples": [
+        { "wrong": "I don't know where is he.", "right": "I don't know where he is.", "note": "Embedded questions = statement order" },
+        { "wrong": "She runs fast enough.", "right": "She runs fast enough.", "note": "Correct — enough after adjective/adverb" }
+      ],
+      "traps": [
+        { "name": "Embedded question word order", "detail": "No inversion in embedded questions.", "example": "Tell me what you ate (not 'what did you eat')." }
+      ],
+      "questions": [
+        { "type": "structure", "prompt": "I wonder _______ she will attend the party.", "options": ["that", "if", "weather", "that if"], "answer": 1, "explanation": "'If' for yes/no questions in embedded clauses." },
+        { "type": "written-expression", "prompt": "We always consider their opinions very carefully before making decisions.", "words": ["always", "carefully"], "underlined": [1, 4], "answer": -1, "explanation": "Correct! Frequency adverb before verb, manner adverb after object." },
+        { "type": "structure", "prompt": "He speaks French _______.", "options": ["very fluently", "fluently very", "very fluent", "fluent"], "answer": 0, "explanation": "Adverb + adverb: 'very fluently.'" },
+        { "type": "written-expression", "prompt": "Do you know where is the nearest hospital?", "words": ["where is"], "underlined": [4, 5], "answer": 0, "explanation": "Embedded question uses statement order: 'where the nearest hospital is.'" },
+        { "type": "structure", "prompt": "She runs _______ fast to win the race.", "options": ["enough", "very", "more", "most"], "answer": 1, "explanation": "'Very fast': intensifier before adjective." }
+      ]
+    },
+    {
+      "id": "redundancy",
+      "title": "Redundancy & Conciseness",
+      "priority": "high",
+      "category": "core",
+      "stage": 3,
+      "summary": "Avoid doubled meaning, double subjects, and unnecessary words.",
+      "explanation": "Watch for:\n• Doubled meaning: return back, repeat again, join together\n• Double subjects: My brother he is...\n• Double negatives: I don't have no money\n\nAlways choose the more concise option.",
+      "examples": [
+        { "wrong": "My brother he is a doctor.", "right": "My brother is a doctor.", "note": "No double subject" },
+        { "wrong": "I don't have no money.", "right": "I don't have any money.", "note": "No double negatives" }
+      ],
+      "traps": [
+        { "name": "Double subjects", "detail": "Subject + pronoun = error", "example": "The book that I bought it... (NO 'it')" }
+      ],
+      "questions": [
+        { "type": "written-expression", "prompt": "The book that I purchased yesterday it was very expensive.", "words": ["it"], "underlined": [4], "answer": 4, "explanation": "Remove 'it'—double subject with relative clause." },
+        { "type": "structure", "prompt": "She _______ the mountain after a difficult climb.", "options": ["returned back to", "returned to", "came back to", "went back to"], "answer": 1, "explanation": "'Returned to' is sufficient—no 'back.'" },
+        { "type": "written-expression", "prompt": "The basic fundamentals of mathematics are essential for all students.", "words": ["basic fundamentals"], "underlined": [1, 2], "answer": 1, "explanation": "Doubled meaning—use 'fundamentals' OR 'basics,' not both." },
+        { "type": "structure", "prompt": "I don't want _______ sugar in my coffee.", "options": ["no", "any", "some", "a"], "answer": 1, "explanation": "No double negatives: 'don't want any' (not 'don't want no')." },
+        { "type": "written-expression", "prompt": "The main reason why she left the company was because she wanted a new challenge.", "words": ["reason", "because"], "underlined": [2, 5], "answer": 5, "explanation": "'The reason is that' (not 'because')—avoids redundancy." }
+      ]
+    },
+    {
+      "id": "pronouns",
+      "title": "Pronoun Agreement & Reference",
+      "priority": "high",
+      "category": "core",
+      "stage": 3,
+      "summary": "Pronouns must agree with antecedents in number, gender, and person. References must be clear.",
+      "explanation": "Agreement: singular subject → singular pronoun.\n\nSubject vs. object: I/we/he/she/it/you/they vs. me/us/him/her/it/you/them.\n\nAvoid ambiguous references: every pronoun must point to ONE clear antecedent.",
+      "examples": [
+        { "wrong": "Every student must bring their book.", "right": "Every student must bring his or her book.", "note": "Singular antecedent = singular pronoun" },
+        { "wrong": "Between you and I...", "right": "Between you and me...", "note": "After preposition = object pronoun" }
+      ],
+      "traps": [
+        { "name": "Subject vs. object pronouns", "detail": "I/he vs. me/him; especially after prepositions", "example": "To him and me (not 'I')" }
+      ],
+      "questions": [
+        { "type": "written-expression", "prompt": "Him and she worked together on the project successfully.", "words": ["Him", "she"], "underlined": [0, 1], "answer": 0, "explanation": "Subject pronouns needed: 'He and she.'" },
+        { "type": "structure", "prompt": "She is taller than _______.", "options": ["me", "I", "myself", "I am"], "answer": 1, "explanation": "Formal TOEFL prefers 'I (am)' in comparisons." },
+        { "type": "written-expression", "prompt": "When John met Bill, he was nervous about the interview.", "words": ["he"], "underlined": [3], "answer": 3, "explanation": "Ambiguous reference—'he' could refer to John or Bill. Clarify by repeating the name." },
+        { "type": "structure", "prompt": "The teacher gave the books to Maria and _______.", "options": ["I", "me", "myself", "mine"], "answer": 1, "explanation": "Object pronoun after 'to': 'to Maria and me.'" },
+        { "type": "written-expression", "prompt": "Every employee must bring their identification to the meeting.", "words": ["their"], "underlined": [3], "answer": 3, "explanation": "'Every employee' is singular, so 'their' should be 'his or her.'" }
+      ]
+    },
+    {
+      "id": "inversion",
+      "title": "Subject-Verb Inversion",
+      "priority": "high",
+      "category": "core",
+      "stage": 3,
+      "summary": "In certain structures, the verb comes before the subject. Common in negatives and conditionals.",
+      "explanation": "Inversion happens with:\n• Negative expressions at start: Never, Rarely, Seldom, Hardly, No sooner, Not only\n• Place expressions: On the hill stands a castle\n• Conditional (formal, 'if' dropped): Had I known\n\nAfter inversion, use auxiliary + subject + verb, like question order.",
+      "examples": [
+        { "wrong": "Never I have seen such a thing.", "right": "Never have I seen such a thing.", "note": "Auxiliary inverts after negative" },
+        { "wrong": "Rarely she complains about anything.", "right": "Rarely does she complain about anything.", "note": "Use 'does' as auxiliary" }
+      ],
+      "traps": [
+        { "name": "Negative expressions invert", "detail": "Never, Rarely, Hardly, No sooner, Not only, Only, Not until", "example": "" }
+      ],
+      "questions": [
+        { "type": "structure", "prompt": "_______ the performance ended, the audience applauded loudly.", "options": ["As soon as", "Hardly had", "No sooner than", "No sooner had"], "answer": 3, "explanation": "'No sooner had' with inversion: 'No sooner had the performance ended than...'" },
+        { "type": "written-expression", "prompt": "Never in my life I have witnessed such a beautiful sunset.", "words": ["Never", "I have"], "underlined": [0, 2], "answer": 2, "explanation": "Inversion needed: 'Never have I witnessed.'" },
+        { "type": "structure", "prompt": "Hardly _______ the movie started when the lights went out.", "options": ["has", "had", "does", "did"], "answer": 1, "explanation": "'Hardly had' with inversion: 'Hardly had the movie started when...'" },
+        { "type": "written-expression", "prompt": "Only by working together we can achieve this goal.", "words": ["Only", "working", "we"], "underlined": [0, 1, 3], "answer": 3, "explanation": "Inversion after 'Only': 'Only by working together can we achieve this.'" },
+        { "type": "structure", "prompt": "Not until midnight _______ the party end.", "options": ["did", "does", "will", "is"], "answer": 0, "explanation": "Inversion: 'Not until midnight did the party end.'" }
+      ]
+    },
+    {
+      "id": "noun-clauses",
+      "title": "Noun Clauses",
+      "priority": "medium",
+      "category": "clauses",
+      "stage": 4,
+      "summary": "A noun clause functions as a noun (subject, object, or complement).",
+      "explanation": "Introduced by:\n• 'that': I know that he is honest\n• wh-words: I don't know where he lives\n• whether/if: I wonder if she will come\n\nCritical: Noun clauses use STATEMENT order, NOT question order.",
+      "examples": [
+        { "wrong": "I don't know where is he.", "right": "I don't know where he is.", "note": "Statement word order in noun clause" },
+        { "wrong": "He is honest is true.", "right": "That he is honest is true.", "note": "'That' required when noun clause is the subject" }
+      ],
+      "traps": [
+        { "name": "Noun clause word order", "detail": "Always statement order, never question inversion", "example": "" }
+      ],
+      "questions": [
+        { "type": "written-expression", "prompt": "What he said was important to everyone who listened.", "words": ["What he said"], "underlined": [0], "answer": -1, "explanation": "Correct! Noun clause 'What he said' with statement word order." },
+        { "type": "structure", "prompt": "I wonder _______ she will arrive on time.", "options": ["that", "if", "what", "whether"], "answer": 3, "explanation": "'Whether' for yes/no questions in noun clauses." },
+        { "type": "written-expression", "prompt": "Why she left the company is still a mystery to everyone.", "words": ["Why she left"], "underlined": [0], "answer": -1, "explanation": "Correct! Noun clause as subject." },
+        { "type": "structure", "prompt": "Tell me _______ you will be ready.", "options": ["that", "when", "which", "what"], "answer": 1, "explanation": "Wh-word 'when' in noun clause." },
+        { "type": "written-expression", "prompt": "The fact that she succeeded surprised no one.", "words": ["that she succeeded"], "underlined": [2], "answer": -1, "explanation": "Correct! Noun clause with 'that' after 'fact.'" }
+      ]
+    },
+    {
+      "id": "gerunds-infinitives",
+      "title": "Gerunds vs. Infinitives",
+      "priority": "medium",
+      "category": "verbs",
+      "stage": 4,
+      "summary": "Some verbs take gerunds (-ing), others take infinitives (to + V), and some by either.",
+      "explanation": "Gerund verbs: enjoy, avoid, finish, mind, suggest, recommend, consider, deny, admit, discuss\n\nInfinitive verbs: want, need, decide, plan, hope, expect, agree, refuse, promise\n\nBoth: begin, start, continue, like, love, hate\n\nAfter prepositions: ALWAYS gerund.",
+      "examples": [
+        { "wrong": "I enjoy to swim.", "right": "I enjoy swimming.", "note": "'Enjoy' takes gerund" },
+        { "wrong": "She decided going home.", "right": "She decided to go home.", "note": "'Decide' takes infinitive" }
+      ],
+      "traps": [
+        { "name": "Gerund-only verbs", "detail": "MEGAFEPS: Mind, Enjoy, Give up, Avoid, Finish, Excuse, Practice, Suggest", "example": "" }
+      ],
+      "questions": [
+        { "type": "written-expression", "prompt": "The company suggested implementing new policies, but the staff refused to consider the changes.", "words": ["suggested implementing"], "underlined": [0, 1], "answer": -1, "explanation": "Correct! 'Suggested implementing' (gerund after suggest)." },
+        { "type": "structure", "prompt": "She is looking forward to _______ the concert next month.", "options": ["attend", "attending", "have attended", "will attend"], "answer": 1, "explanation": "After preposition 'to' = gerund: 'attending.'" },
+        { "type": "written-expression", "prompt": "He admitted making the mistake and apologized to everyone.", "words": ["admitted making"], "underlined": [1, 2], "answer": -1, "explanation": "Correct! 'Admitted making' (gerund after admit)." },
+        { "type": "structure", "prompt": "She promised _______ the report by Friday.", "options": ["completing", "to complete", "complete", "to completing"], "answer": 1, "explanation": "'Promise' takes infinitive: 'to complete.'" },
+        { "type": "written-expression", "prompt": "Avoid using your phone while driving or eating.", "words": ["Avoid using"], "underlined": [0, 1], "answer": -1, "explanation": "Correct! 'Avoid' takes gerund: 'avoid using.'" }
+      ]
+    },
+    {
+      "id": "modal-verbs",
+      "title": "Modal Verbs",
+      "priority": "medium",
+      "category": "verbs",
+      "stage": 4,
+      "summary": "Modals (can, could, may, might, must, should, will, would) are followed by the base verb.",
+      "explanation": "Modals + base form (NO 'to,' NO -s, NO -ed).\n\nUsage:\n• can/could = ability\n• may/might = permission, possibility\n• must = obligation, certainty\n• should = advice, expectation",
+      "examples": [
+        { "wrong": "She must to finish.", "right": "She must finish.", "note": "No 'to' after modal" },
+        { "wrong": "He musts be tired.", "right": "He must be tired.", "note": "No -s on modals" }
+      ],
+      "traps": [
+        { "name": "Modal + base verb", "detail": "No 'to,' no conjugation", "example": "can swim (not 'can to swim')" }
+      ],
+      "questions": [
+        { "type": "written-expression", "prompt": "You should to complete the assignment before the deadline.", "words": ["should to"], "underlined": [1, 2], "answer": 1, "explanation": "Modal should not be followed by 'to': 'should complete.'" },
+        { "type": "structure", "prompt": "If she had studied harder, she _______ passed the exam.", "options": ["could have", "could pass", "must pass", "will have"], "answer": 0, "explanation": "Conditional Type 3: would/could have + V3: 'could have passed.'" },
+        { "type": "written-expression", "prompt": "The problem must be solved quickly to prevent further damage.", "words": ["must be"], "underlined": [1, 2], "answer": -1, "explanation": "Correct! Modal passive: 'must be solved.'" },
+        { "type": "structure", "prompt": "You _______ attend the meeting tomorrow if you're not feeling well.", "options": ["don't have to", "must not", "shouldn't", "can't"], "answer": 0, "explanation": "'Don't have to' = not necessary; 'must not' = prohibition." },
+        { "type": "written-expression", "prompt": "She might have forgotten about the appointment.", "words": ["might have"], "underlined": [1, 2], "answer": -1, "explanation": "Correct! Modal perfect for past possibility." }
+      ]
+    },
+    {
+      "id": "passive-voice",
+      "title": "Passive Voice",
+      "priority": "medium",
+      "category": "verbs",
+      "stage": 4,
+      "summary": "Form: be + past participle. Use when action is more important than the doer.",
+      "explanation": "Structure: be + V3\n\nTenses:\nPresent: is written\nPast: was written\nPerfect: has been written\nProgressive: is being written\nModal: must be solved",
+      "examples": [
+        { "wrong": "The book wrote by Hemingway is famous.", "right": "The book written by Hemingway is famous.", "note": "Use -ed form, not past tense" },
+        { "wrong": "My car is repairing now.", "right": "My car is being repaired now.", "note": "Progressive passive: is being repaired" }
+      ],
+      "traps": [
+        { "name": "be + V3, not just V2", "detail": "Must have both be + past participle", "example": "" }
+      ],
+      "questions": [
+        { "type": "structure", "prompt": "The problem _______ quickly.", "options": ["must solve", "must be solved", "must solved", "solve must"], "answer": 1, "explanation": "Passive: must be solved." },
+        { "type": "written-expression", "prompt": "The proposal was rejected by the committee without discussion.", "words": ["was rejected"], "underlined": [1, 2], "answer": -1, "explanation": "Correct! Past passive: 'was rejected.'" },
+        { "type": "structure", "prompt": "The letter _______ by the secretary yesterday.", "options": ["was written", "wrote", "was write", "writing"], "answer": 0, "explanation": "Simple past passive: 'was written.'" },
+        { "type": "written-expression", "prompt": "These documents must be signed before they can be filed.", "words": ["must be signed", "can be filed"], "underlined": [1, 5], "answer": -1, "explanation": "Correct! Both passive structures properly formed." },
+        { "type": "structure", "prompt": "The new regulations _______ implemented next quarter.", "options": ["will be", "will have been", "are being", "have been"], "answer": 0, "explanation": "Simple future passive: 'will be implemented.'" }
+      ]
+    },
+    {
+      "id": "sequence-of-tenses",
+      "title": "Sequence of Tenses",
+      "priority": "medium",
+      "category": "verbs",
+      "stage": 4,
+      "summary": "When main verb is past, dependent clauses usually shift back one tense.",
+      "explanation": "Present → Past\nPresent Perfect → Past Perfect\nWill → Would\nCan → Could\nMay → Might\n\nRule: When reporting verb is past, shift reported tenses back.",
+      "examples": [
+        { "wrong": "She said she is tired.", "right": "She said she was tired.", "note": "Present shifts to past" },
+        { "wrong": "He said he has finished.", "right": "He said he had finished.", "note": "Present perfect shifts to past perfect" }
+      ],
+      "traps": [
+        { "name": "Tense backshift in reported speech", "detail": "Main verb past = shift dependent clauses back", "example": "" }
+      ],
+      "questions": [
+        { "type": "structure", "prompt": "The manager said the project _______ completed by Friday.", "options": ["will be", "would be", "is", "was"], "answer": 1, "explanation": "After past 'said,' use 'would be' (shifted future)." },
+        { "type": "written-expression", "prompt": "The witness reported that the car was traveling east when the accident happened.", "words": ["was traveling", "happened"], "underlined": [2, 5], "answer": -1, "explanation": "Correct! Both past tense, showing proper sequence." },
+        { "type": "structure", "prompt": "She told me she _______ the job yesterday.", "options": ["finished", "has finished", "had finished", "was finishing"], "answer": 2, "explanation": "Two past actions: 'had finished' (first) before she told me (second)." },
+        { "type": "written-expression", "prompt": "The doctor explained that the patient will need surgery to recover fully.", "words": ["will need"], "underlined": [3], "answer": 3, "explanation": "After past 'explained,' future should shift to conditional: 'would need.'" },
+        { "type": "structure", "prompt": "He claimed he _______ never seen the document before.", "options": ["has", "had", "have", "would have"], "answer": 1, "explanation": "After 'claimed' (past), use past perfect: 'had seen.'" }
+      ]
+    },
+    {
+      "id": "conditionals-advanced",
+      "title": "Conditional Sentences",
+      "priority": "medium",
+      "category": "clauses",
+      "stage": 4,
+      "summary": "Different types: real (Type 1), hypothetical (Type 2), unreal past (Type 3).",
+      "explanation": "Type 0: If + present, present (general truth)\nType 1: If + present, will + V (real future)\nType 2: If + past, would + V (hypothetical now)\nType 3: If + past perfect, would have + V3 (impossible past)\n\nImportant: Use 'were' for all subjects in Type 2 (formal).",
+      "examples": [
+        { "wrong": "If I was rich, I would travel.", "right": "If I were rich, I would travel.", "note": "Formal: use 'were' for all subjects" },
+        { "wrong": "If I will see him, I will tell him.", "right": "If I see him, I will tell him.", "note": "No 'will' in if-clause (Type 1)" }
+      ],
+      "traps": [
+        { "name": "Type 2: use 'were'", "detail": "Subjunctive mood in Type 2", "example": "If I were you..." }
+      ],
+      "questions": [
+        { "type": "structure", "prompt": "If she _______ studied harder, she would have passed the exam.", "options": ["would have", "had", "was", "is"], "answer": 1, "explanation": "Type 3: If + past perfect: 'had studied.'" },
+        { "type": "written-expression", "prompt": "If you were in my position, would you make the same decision?", "words": ["were", "would"], "underlined": [1, 3], "answer": -1, "explanation": "Correct Type 2! 'Were' and 'would make.'" },
+        { "type": "structure", "prompt": "If you heat water to 100°C, it _______ boil.", "options": ["will", "would", "is going to", "might"], "answer": 0, "explanation": "Type 0 (general truth): 'will boil.'" },
+        { "type": "written-expression", "prompt": "If I had known about the meeting, I would have been there.", "words": ["had known", "would have"], "underlined": [2, 4], "answer": -1, "explanation": "Correct Type 3! Past perfect condition with 'would have.'" },
+        { "type": "structure", "prompt": "If she _______ time, she will call you.", "options": ["has", "will have", "have", "had"], "answer": 0, "explanation": "Type 1: If + present: 'If she has time.'" }
+      ]
+    },
+    {
+      "id": "relative-clauses",
+      "title": "Relative Clauses (Adjective)",
+      "priority": "medium",
+      "category": "clauses",
+      "stage": 4,
+      "summary": "Modifies a noun using relative pronouns (who, which, that, whose, where, when, why).",
+      "explanation": "Relative pronouns:\nWho = people (subject)\nWhom = people (object)\nWhich = things\nThat = people or things\nWhose = possessive\nWhere/When = adverbials\n\nDefining: no commas (essential)\nNon-defining: with commas (extra info, use who not that)",
+      "examples": [
+        { "wrong": "The girl which I met is friendly.", "right": "The girl who I met is friendly.", "note": "'Which' for things, 'who' for people" },
+        { "wrong": "My father, that lives in Tokyo, is a doctor.", "right": "My father, who lives in Tokyo, is a doctor.", "note": "Non-defining uses 'who,' not 'that'" }
+      ],
+      "traps": [
+        { "name": "Who vs. which vs. that", "detail": "People: who/that; Things: which/that", "example": "" }
+      ],
+      "questions": [
+        { "type": "written-expression", "prompt": "The scientist who discovered the element was awarded a Nobel Prize.", "words": ["who discovered"], "underlined": [1], "answer": -1, "explanation": "Correct! 'Who' for people as subject." },
+        { "type": "structure", "prompt": "The book _______ I read last week was very interesting.", "options": ["that", "which", "who", "where"], "answer": 0, "explanation": "'That' or 'which' (omissible since object): 'The book (that) I read.'" },
+        { "type": "written-expression", "prompt": "The students which attended the conference were impressed.", "words": ["which"], "underlined": [1], "answer": 1, "explanation": "Should be 'who' (people), not 'which.'" },
+        { "type": "structure", "prompt": "The city _______ I was born is now a major tourist destination.", "options": ["where", "that", "which", "in which"], "answer": 0, "explanation": "'Where' for place: 'The city where I was born.'" },
+        { "type": "written-expression", "prompt": "The professor, who has 30 years of experience, is retiring.", "words": ["who has"], "underlined": [1], "answer": -1, "explanation": "Correct! Non-defining (commas) uses 'who.'" }
+      ]
+    },
+    {
+      "id": "adverb-clauses",
+      "title": "Adverb Clauses",
+      "priority": "medium",
+      "category": "clauses",
+      "stage": 4,
+      "summary": "Modifies the main verb, introduced by subordinating conjunctions (when, because, although, if).",
+      "explanation": "Time: when, while, before, after, since, until\nCause: because, since, as\nContrast: although, though, even though\nPurpose: so that, in order that\nCondition: if, unless, provided that\n\nTrap: Don't use both 'although' and 'but'!",
+      "examples": [
+        { "wrong": "Although he is rich, but he isn't happy.", "right": "Although he is rich, he isn't happy.", "note": "'Although' already shows contrast; no 'but'" },
+        { "wrong": "Because he was late, so he missed the bus.", "right": "Because he was late, he missed the bus.", "note": "'Because' is enough; no 'so'" }
+      ],
+      "traps": [
+        { "name": "No double conjunctions", "detail": "Don't use both subordinating and coordinating", "example": "Although...but is WRONG" }
+      ],
+      "questions": [
+        { "type": "written-expression", "prompt": "Although the weather was terrible, the event was not cancelled.", "words": ["Although"], "underlined": [0], "answer": -1, "explanation": "Correct! No 'but' after 'although.'" },
+        { "type": "structure", "prompt": "She arrived _______ the meeting had already started.", "options": ["because", "after", "unless", "since"], "answer": 1, "explanation": "'After' shows sequence." },
+        { "type": "written-expression", "prompt": "Because it was raining heavily, so we decided to postpone the picnic.", "words": ["so"], "underlined": [4], "answer": 4, "explanation": "Remove 'so'—'because' already shows the cause." },
+        { "type": "structure", "prompt": "_______ you finish your work, you can go home.", "options": ["If", "Once", "Unless", "While"], "answer": 1, "explanation": "'Once' = as soon as." },
+        { "type": "written-expression", "prompt": "He studied hard so that he would pass the exam.", "words": ["so that"], "underlined": [2], "answer": -1, "explanation": "Correct! 'So that' (purpose)." }
+      ]
+    },
+    {
+      "id": "reported-speech-indirect",
+      "title": "Reported (Indirect) Speech",
+      "priority": "medium",
+      "category": "clauses",
+      "stage": 4,
+      "summary": "Converting direct speech to reported speech with tense backshift and word changes.",
+      "explanation": "Statements: \"I am tired\" → She said she was tired\nQuestions: \"Where do you live?\" → He asked where I lived\nCommands: \"Sit down!\" → He told me to sit down\n\nTime changes: now→then, today→that day, tomorrow→the next day",
+      "examples": [
+        { "wrong": "She said that she is tired.", "right": "She said that she was tired.", "note": "Tense backshift" },
+        { "wrong": "He asked what did I eat.", "right": "He asked what I ate.", "note": "Question becomes statement order" }
+      ],
+      "traps": [
+        { "name": "Tense backshift", "detail": "Main verb past = shift reported tenses", "example": "" }
+      ],
+      "questions": [
+        { "type": "structure", "prompt": "He asked _______ the event would be held.", "options": ["when", "when would", "would when", "when will"], "answer": 0, "explanation": "Reported questions: 'asked when the event would be held.'" },
+        { "type": "written-expression", "prompt": "The teacher told the students that they should complete their assignments before Friday.", "words": ["should"], "underlined": [4], "answer": -1, "explanation": "Correct! 'Should' (shifted)." },
+        { "type": "structure", "prompt": "She said she _______ finish the project by tomorrow.", "options": ["will", "would", "can", "could"], "answer": 1, "explanation": "After 'said,' future shifts: 'would finish.'" },
+        { "type": "written-expression", "prompt": "He told me that he is working on a new novel.", "words": ["is working"], "underlined": [4], "answer": 4, "explanation": "Should be 'was working' (tense backshift)." },
+        { "type": "structure", "prompt": "They asked _______ we had seen the movie.", "options": ["if", "whether", "did", "do"], "answer": 0, "explanation": "Yes-no question: 'asked if we had seen.'" }
+      ]
+    },
+    {
+      "id": "so-such-that",
+      "title": "So/Such...that",
+      "priority": "high",
+      "category": "special",
+      "stage": 5,
+      "summary": "Expressing degree and consequence using 'so' or 'such.'",
+      "explanation": "So + adjective/adverb + that: It was so cold that...\nSo + many/few + noun + that: so many people that...\nSuch + (a/an) + adjective + noun + that: such a cold day that...\n\nTrap: Use 'such' with nouns, 'so' with adjectives/adverbs.",
+      "examples": [
+        { "wrong": "It was a so cold day.", "right": "It was such a cold day.", "note": "With noun: 'such'" },
+        { "wrong": "She is such beautiful.", "right": "She is so beautiful.", "note": "No noun: 'so'" }
+      ],
+      "traps": [
+        { "name": "So vs. Such", "detail": "So + adj/adv; Such + (a/an) + adj + noun", "example": "" }
+      ],
+      "questions": [
+        { "type": "written-expression", "prompt": "The movie was so entertaining that everyone stayed until the end.", "words": ["so entertaining", "that"], "underlined": [1, 3], "answer": -1, "explanation": "Correct! 'So + adjective + that.'" },
+        { "type": "structure", "prompt": "He ran _______ fast that he won the race easily.", "options": ["so", "such", "such a", "so a"], "answer": 0, "explanation": "'So + adverb.'" },
+        { "type": "written-expression", "prompt": "There were such people at the concert that many had to stand.", "words": ["such"], "underlined": [2], "answer": 2, "explanation": "Should be 'so many people' (countable)." },
+        { "type": "structure", "prompt": "It was _______ a beautiful sunset that we took many photographs.", "options": ["so", "such", "such a", "so a"], "answer": 2, "explanation": "'Such a' + adjective + noun.'" },
+        { "type": "written-expression", "prompt": "The weather was so terrible that we canceled the outdoor event.", "words": ["so terrible"], "underlined": [2], "answer": -1, "explanation": "Correct! 'So + adjective.'" }
+      ]
+    },
+    {
+      "id": "quantifiers-determiners",
+      "title": "Quantifiers & Determiners",
+      "priority": "high",
+      "category": "special",
+      "stage": 5,
+      "summary": "Using correct quantifiers for countable vs. uncountable nouns.",
+      "explanation": "Countable: many, few, a few, several, both, each, every\nUncountable: much, little, a little, a great deal of\nBoth: some, any, a lot of, all, most, no\n\n'A few/little' = some (positive); 'few/little' = almost none (negative)",
+      "examples": [
+        { "wrong": "She has much friends.", "right": "She has many friends.", "note": "Countable = 'many'" },
+        { "wrong": "I have many information.", "right": "I have much information.", "note": "Uncountable = 'much'" }
+      ],
+      "traps": [
+        { "name": "Countable vs. uncountable", "detail": "Many/few vs. much/little", "example": "" }
+      ],
+      "questions": [
+        { "type": "written-expression", "prompt": "She received much helpful advice from her mentor regarding her career.", "words": ["much"], "underlined": [1], "answer": -1, "explanation": "Correct! 'Advice' is uncountable." },
+        { "type": "structure", "prompt": "I have _______ experience with this software.", "options": ["many", "few", "much", "several"], "answer": 2, "explanation": "'Experience' is uncountable: 'much experience.'" },
+        { "type": "written-expression", "prompt": "We have few resources available to complete this project.", "words": ["few"], "underlined": [2], "answer": -1, "explanation": "Correct! 'Few' shows scarcity." },
+        { "type": "structure", "prompt": "There are _______ students in the class who speak three languages.", "options": ["a little", "a few", "few", "little"], "answer": 1, "explanation": "'A few' = some (positive)." },
+        { "type": "written-expression", "prompt": "The news is good, but there are still many problems to solve.", "words": ["many problems"], "underlined": [5], "answer": -1, "explanation": "Correct! 'Many' for countable 'problems.'" }
+      ]
+    },
+    {
+      "id": "prepositions-idioms",
+      "title": "Prepositions (Common Errors)",
+      "priority": "high",
+      "category": "special",
+      "stage": 5,
+      "summary": "Verb-preposition and adjective-preposition combinations commonly tested on TOEFL.",
+      "explanation": "Verb + prep: agree WITH, approve OF, believe IN, consist OF, depend ON, insist ON, succeed IN\n\nAdj + prep: afraid OF, different FROM, similar TO, interested IN, proud OF, married TO\n\nTime: AT (hour), ON (day), IN (month/year)",
+      "examples": [
+        { "wrong": "She is married with John.", "right": "She is married to John.", "note": "'Married' takes 'to'" },
+        { "wrong": "Different than", "right": "Different from", "note": "Formal: 'different from'" }
+      ],
+      "traps": [
+        { "name": "Verb + preposition combinations", "detail": "Fixed idioms to memorize", "example": "" }
+      ],
+      "questions": [
+        { "type": "written-expression", "prompt": "The team discussed about the new strategy for the marketing campaign.", "words": ["discussed about"], "underlined": [1], "answer": 1, "explanation": "'Discuss' does not take 'about.'" },
+        { "type": "structure", "prompt": "She is very interested _______ learning Spanish.", "options": ["at", "with", "in", "to"], "answer": 2, "explanation": "'Interested in.'" },
+        { "type": "written-expression", "prompt": "The new policy is capable of improving our operations.", "words": ["capable of"], "underlined": [2], "answer": -1, "explanation": "Correct! 'Capable of.'" },
+        { "type": "structure", "prompt": "We succeeded _______ finding a solution to the problem.", "options": ["at", "on", "in", "with"], "answer": 2, "explanation": "'Succeeded in.'" },
+        { "type": "written-expression", "prompt": "The book is different from the movie in many ways.", "words": ["different from"], "underlined": [2], "answer": -1, "explanation": "Correct! 'Different from.'" }
+      ]
+    },
+    {
+      "id": "confusable-verbs",
+      "title": "Confusable Pairs",
+      "priority": "high",
+      "category": "errors",
+      "stage": 5,
+      "summary": "Commonly confused words: lie/lay, rise/raise, sit/set, affect/effect.",
+      "explanation": "Lie (recline): lie→lay→lain (no object)\nLay (place): lay→laid→laid (needs object)\n\nRise (go up): rise→rose→risen (no object)\nRaise (lift): raise→raised→raised (needs object)\n\nAffect (verb) vs. Effect (noun)\nAccept (take) vs. Except (exclude)",
+      "examples": [
+        { "wrong": "She laid in bed all morning.", "right": "She lay in bed all morning.", "note": "'Lie' (recline) = lay (past)" },
+        { "wrong": "The sun raises.", "right": "The sun rises.", "note": "'Rise' (no object)" }
+      ],
+      "traps": [
+        { "name": "Lie vs. Lay", "detail": "Lie = no object; Lay = needs object", "example": "I lie down vs. I lay the book" }
+      ],
+      "questions": [
+        { "type": "structure", "prompt": "The student _______ the textbook on the desk before leaving.", "options": ["lay", "layed", "laid", "lain"], "answer": 2, "explanation": "'Laid' (past of lay)." },
+        { "type": "written-expression", "prompt": "The sun rises in the east and sets in the west every day.", "words": ["rises"], "underlined": [1], "answer": -1, "explanation": "Correct! 'Rise' (no object)." },
+        { "type": "structure", "prompt": "The weather will _______ our plans for the outdoor event.", "options": ["effect", "affect", "effect out", "affectment"], "answer": 1, "explanation": "'Affect' (verb = influence)." },
+        { "type": "written-expression", "prompt": "Everyone except Maria attended the meeting.", "words": ["except"], "underlined": [1], "answer": -1, "explanation": "Correct! 'Except' (exclude), not 'accept.'" },
+        { "type": "structure", "prompt": "After lying on the beach for hours, she was exhausted.", "options": ["lying", "laying", "lain", "laid"], "answer": 0, "explanation": "'Lying' (recline, no object)." }
+      ]
+    },
+    {
+      "id": "causative-advanced",
+      "title": "Causative Verbs",
+      "priority": "medium",
+      "category": "verbs",
+      "stage": 4,
+      "summary": "Using have/get/make/let to express causation.",
+      "explanation": "Have + person + V (base): I had him fix the car\nGet + person + to V: I got him to fix the car\nMake + person + V (base): She made me cry\nLet + person + V (base): They let us leave\n\nPassive: have/get + thing + V3: I had my hair cut",
+      "examples": [
+        { "wrong": "He made me to leave.", "right": "He made me leave.", "note": "No 'to' after make" },
+        { "wrong": "I had my car fix.", "right": "I had my car fixed.", "note": "Passive causative: past participle" }
+      ],
+      "traps": [
+        { "name": "Make/let + base verb", "detail": "No 'to'", "example": "" }
+      ],
+      "questions": [
+        { "type": "structure", "prompt": "The coach _______ the team practice every morning.", "options": ["makes", "makes to", "has to", "gets to"], "answer": 0, "explanation": "'Makes the team practice.'" },
+        { "type": "written-expression", "prompt": "She had her dress altered by a professional tailor.", "words": ["had", "altered"], "underlined": [1, 3], "answer": -1, "explanation": "Correct! 'Had her dress altered.'" },
+        { "type": "structure", "prompt": "I _______ my mechanic fix the brakes on my car.", "options": ["had", "have", "make", "get to"], "answer": 0, "explanation": "'Had my mechanic fix.'" },
+        { "type": "written-expression", "prompt": "The parents let their children decide where to go on vacation.", "words": ["let", "decide"], "underlined": [1, 4], "answer": -1, "explanation": "Correct! 'Let their children decide.'" },
+        { "type": "structure", "prompt": "We _______ our house painted before the holidays.", "options": ["had", "made", "got", "let"], "answer": 0, "explanation": "'Had our house painted.'" }
+      ]
+    },
+    {
+      "id": "subjunctive",
+      "title": "Subjunctive Mood",
+      "priority": "medium",
+      "category": "verbs",
+      "stage": 4,
+      "summary": "Using base verb form after demand, insist, important, essential, wish.",
+      "explanation": "Subjunctive triggers: demand, insist, request, suggest, recommend, important, essential\n\nPattern: verb + that + subject + base verb (no -s, no past)\n\nWish + past = unreal present: I wish I were rich\nWish + past perfect = unreal past: I wish I had studied",
+      "examples": [
+        { "wrong": "The teacher demanded that he is quiet.", "right": "The teacher demanded that he be quiet.", "note": "Base form, not is" },
+        { "wrong": "I wish I am rich.", "right": "I wish I were rich.", "note": "'Wish' + past (were)" }
+      ],
+      "traps": [
+        { "name": "Subjunctive base form", "detail": "No -s, -ed, or conjugation", "example": "that he be (not is)" }
+      ],
+      "questions": [
+        { "type": "structure", "prompt": "The principal insisted that all students _______ on time.", "options": ["arrive", "arrives", "arrived", "will arrive"], "answer": 0, "explanation": "Subjunctive: 'arrive' (base form)." },
+        { "type": "written-expression", "prompt": "It is essential that the deadline is met by Friday.", "words": ["is met"], "underlined": [3], "answer": 3, "explanation": "Should be 'be met' (subjunctive)." },
+        { "type": "structure", "prompt": "I wish I _______ more time to finish the project.", "options": ["have", "had", "will have", "am having"], "answer": 1, "explanation": "'Wish' (unreal present): 'had.'" },
+        { "type": "written-expression", "prompt": "The committee recommended that a new policy is implemented.", "words": ["is"], "underlined": [4], "answer": 4, "explanation": "Should be 'be implemented' (subjunctive)." },
+        { "type": "structure", "prompt": "I wish I _______ studied harder for the exam.", "options": ["have", "had", "would have", "was having"], "answer": 1, "explanation": "'Wish' (unreal past): 'had studied.'" }
+      ]
+    },
+    {
+      "id": "conjunctions",
+      "title": "Conjunctions & Transitions",
+      "priority": "medium",
+      "category": "special",
+      "stage": 5,
+      "summary": "Coordinating, subordinating, and conjunctive adverbs; avoiding double conjunctions.",
+      "explanation": "Coordinating (FANBOYS): for, and, nor, but, or, yet, so\nSubordinating: because, although, when, if, since\nConjunctive adverbs: however, therefore, moreover, nevertheless (need ; or .)\n\nTrap: Don't use both subordinating and coordinating conjunctions.",
+      "examples": [
+        { "wrong": "Although he is rich, but he isn't happy.", "right": "Although he is rich, he isn't happy.", "note": "No 'but' after 'although'" },
+        { "wrong": "It was raining, however we went out.", "right": "It was raining; however, we went out.", "note": "Conjunctive adverb needs ; or ." }
+      ],
+      "traps": [
+        { "name": "Double conjunctions", "detail": "No 'although...but' or 'because...so'", "example": "" }
+      ],
+      "questions": [
+        { "type": "written-expression", "prompt": "Although the weather was terrible, the event was not cancelled.", "words": ["Although"], "underlined": [0], "answer": -1, "explanation": "Correct! No 'but.'" },
+        { "type": "structure", "prompt": "She studied hard. _______, she passed the exam.", "options": ["Because", "Therefore", "Although", "However"], "answer": 1, "explanation": "'Therefore' (conjunctive adverb)." },
+        { "type": "written-expression", "prompt": "Because it was raining heavily, so we decided to postpone.", "words": ["so"], "underlined": [4], "answer": 4, "explanation": "Remove 'so.'" },
+        { "type": "structure", "prompt": "The project was ambitious; _______, it was completed on time.", "options": ["but", "therefore", "so", "because"], "answer": 1, "explanation": "'Therefore' or 'however' (conjunctive adverb)." },
+        { "type": "written-expression", "prompt": "Either we improve our performance, or we will lose our clients.", "words": ["Either", "or"], "underlined": [0, 2], "answer": -1, "explanation": "Correct! Correlative pair." }
+      ]
+    }
+  ]
+}
